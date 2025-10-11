@@ -40,15 +40,6 @@ nav {
   height: 65vh;
 }
 
-.game-list {
-  background-color: #2a2f38;
-  color: white;
-  padding: 15px;
-  border-radius: 8px;
-  width: 15%;
-  height: 100%;
-}
-
 .achievement-list {
   background-color: #2a2f38;
   color: white;

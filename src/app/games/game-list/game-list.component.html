@@ -1,0 +1,14 @@
+<div class="card">
+  <div class="card-header">
+    <h2>Game List</h2>
+  </div>
+  <div class="card-body">
+    <ul class="list-group">
+      @for (game of svc.gameList(); track game.appid) {
+      <li class="game-card">
+        {{ game.gameName }}
+      </li>
+    }
+    </ul>
+  </div>
+</div>
